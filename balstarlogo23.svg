@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="77.347694mm"
+   height="75.150314mm"
+   viewBox="0 0 77.347695 75.150315"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="balstarlogo23.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.56441565"
+     inkscape:cx="38.092495"
+     inkscape:cy="57.581678"
+     inkscape:window-width="1172"
+     inkscape:window-height="643"
+     inkscape:window-x="133"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient8"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#00e1ff;stop-opacity:0;"
+         offset="0.09"
+         id="stop9" />
+      <stop
+         style="stop-color:#0064ff;stop-opacity:0.997118;"
+         offset="0.98000002"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient4"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#5ad331;stop-opacity:0.99711818;"
+         offset="0"
+         id="stop4" />
+      <stop
+         style="stop-color:#5ad331;stop-opacity:0;"
+         offset="1"
+         id="stop5" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4"
+       id="radialGradient5"
+       cx="32.013508"
+       cy="113.0696"
+       fx="32.013508"
+       fy="113.0696"
+       r="2.7540467"
+       gradientTransform="matrix(5.8074437,-1.5538328,2.6340995,12.330141,-446.73734,-1224.4805)"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient8"
+       id="radialGradient9"
+       cx="32.505089"
+       cy="113.50885"
+       fx="32.505089"
+       fy="113.50885"
+       r="0.68366355"
+       gradientTransform="matrix(2.60963,0,0,2.7435138,-46.791242,-188.74052)"
+       gradientUnits="userSpaceOnUse"
+       spreadMethod="reflect" />
+  </defs>
+  <g
+     inkscape:label="图层 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-24.141853,-73.363108)">
+    <g
+       id="g16"
+       transform="matrix(1.875,0,0,1.875,-25.518882,-123.52192)">
+      <rect
+         style="opacity:0.92;fill:#ffffff;fill-opacity:0.965418;stroke-width:0.264583"
+         id="rect14"
+         width="41.252102"
+         height="40.08017"
+         x="26.485725"
+         y="105.00535" />
+      <ellipse
+         style="opacity:0.92;fill:url(#radialGradient5);stroke-width:0.730434"
+         id="path4"
+         cx="35.826485"
+         cy="123.63065"
+         rx="7.1870427"
+         ry="6.8453054" />
+      <ellipse
+         style="opacity:0.92;fill:#ffffff;fill-opacity:0.997118;stroke-width:0.730434"
+         id="path5"
+         cx="31.412191"
+         cy="126.7869"
+         rx="3.0546107"
+         ry="2.662199" />
+      <ellipse
+         style="opacity:0.92;fill:#ffffff;fill-opacity:0.997118;stroke-width:0.730434"
+         id="path6"
+         cx="38.089088"
+         cy="122.6726"
+         rx="2.5950673"
+         ry="2.7227035" />
+      <ellipse
+         style="opacity:0.92;fill:url(#radialGradient9);stroke-width:0.766085"
+         id="path7"
+         cx="38.035015"
+         cy="122.67256"
+         rx="1.7841089"
+         ry="1.8756403" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:50.8px;line-height:274.628px;font-family:'Monospac821 BT';-inkscape-font-specification:'Monospac821 BT';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:224.615;display:inline;opacity:0.92;fill:#002255;fill-opacity:0.997118;stroke-width:0.264583"
+         x="34.721817"
+         y="110.62919"
+         id="text9"
+         transform="matrix(0.10081053,0,0,0.11282007,40.08693,109.43971)"><tspan
+           x="34.721817"
+           y="110.62919"
+           id="tspan3"><tspan
+             style="fill:#223a8e;fill-opacity:0.965418"
+             id="tspan1">Balstar</tspan><tspan
+             style="fill:#002c6d"
+             id="tspan2">
+</tspan></tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.42968px;line-height:18.541px;font-family:'Monospac821 BT';-inkscape-font-specification:'Monospac821 BT';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:0.92;fill:#223a8e;fill-opacity:0.965418;stroke-width:0.017863"
+         x="62.325989"
+         y="92.105316"
+         id="text13"
+         transform="scale(0.72905821,1.3716326)"><tspan
+           sodipodi:role="line"
+           id="tspan13"
+           style="stroke-width:0.017863"
+           x="62.325989"
+           y="92.105316">Environmental</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.25972px;line-height:33.8404px;font-family:'Monospac821 BT';-inkscape-font-specification:'Monospac821 BT';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:0.92;fill:#223a8e;fill-opacity:0.965418;stroke-width:0.0326028"
+         x="36.851196"
+         y="156.17453"
+         id="text14"
+         transform="scale(1.1681272,0.85607115)"><tspan
+           sodipodi:role="line"
+           id="tspan14"
+           style="fill:#d7612c;fill-opacity:0.965418;stroke-width:0.0326028"
+           x="36.851196"
+           y="156.17453">博事德</tspan></text>
+      <rect
+         style="opacity:0.92;fill:#ffffff;fill-opacity:0.965418;stroke-width:0.264583"
+         id="rect15"
+         width="0.4687739"
+         height="2.3438697"
+         x="44.299133"
+         y="115.55276" />
+    </g>
+  </g>
+</svg>
